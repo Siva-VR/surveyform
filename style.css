@@ -1,0 +1,89 @@
+/* ...existing code... */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 10px;
+    font-family: Arial, sans-serif;
+    background: #f3f7ff;
+    min-height: 100vh;
+}
+.form-box {
+    width: 420px;
+    background: #fff;
+    padding: 18px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(20,30,60,0.08);
+}
+.form-box h2, .form-box h3 {
+    text-align: center;
+}
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border-radius: 6px;
+    border: 1px solid #cfd8ff;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+input[type="radio"], input[type="checkbox"]{
+    width: auto;
+    margin-right: 6px;
+}
+.label {
+    font-weight: 600;
+    margin-top: 8px;
+    display: block;
+}
+.choices label, .rating label{
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 14px;
+}
+.checkbox-inline {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+button {
+    display: inline-block;
+    padding: 10px 12px;
+    border: none;
+    background: #3466ff;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 6px;
+}
+.actions {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 6px;
+}
+button[disabled] { background: #aaa; cursor: not-allowed; }
+.error { color: #d64545; font-size: 13px; margin-top: -8px; margin-bottom: 8px; display:block; }
+.responses {
+    max-height: 240px;
+    overflow: auto;
+    border: 1px dashed #e0e6ff;
+    padding: 8px;
+    border-radius: 6px;
+    background: #fbfdff;
+}
+.response-item {
+    padding: 8px;
+    border-bottom: 1px solid #eef3ff;
+    font-size: 13px;
+}
+.response-item:last-child { border-bottom: none; }
+small.meta { color: #556; display:block; margin-top:6px; }
+/* responsive */
+@media (max-width: 480px) {
+    .form-box { width: 96%; padding: 12px; }
+}
+/* ...existing code... */

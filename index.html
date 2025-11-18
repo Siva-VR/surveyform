@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive Survey</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="form-box">
+        <h2>Quick Survey</h2>
+
+        <form id="surveyForm" novalidate>
+            <input id="name" type="text" placeholder="Full name" required />
+            <span class="error" id="nameError"></span>
+
+            <input id="email" type="email" placeholder="Email (optional)" />
+            <span class="error" id="emailError"></span>
+
+            <input id="age" type="number" min="0" max="120" placeholder="Age (optional)" />
+            <span class="error" id="ageError"></span>
+
+            <label class="label">Rate your experience</label>
+            <div class="rating" id="rating">
+                <label><input type="radio" name="rate" value="1" />1</label>
+                <label><input type="radio" name="rate" value="2" />2</label>
+                <label><input type="radio" name="rate" value="3" />3</label>
+                <label><input type="radio" name="rate" value="4" />4</label>
+                <label><input type="radio" name="rate" value="5" checked />5</label>
+            </div>
+
+            <label class="label">Topics you care about (choose any)</label>
+            <div class="choices">
+                <label><input type="checkbox" value="Performance" />Performance</label>
+                <label><input type="checkbox" value="Design" />Design</label>
+                <label><input type="checkbox" value="Features" />Features</label>
+                <label><input type="checkbox" value="Support" />Support</label>
+            </div>
+
+            <textarea id="comments" rows="3" placeholder="Any comments (optional)"></textarea>
+
+            <label class="checkbox-inline">
+                <input id="consent" type="checkbox" required />
+                I agree to save my response locally
+            </label>
+            <span class="error" id="consentError"></span>
+
+            <button id="submitBtn" type="submit">Submit Response</button>
+        </form>
+
+        <div class="actions">
+            <button id="downloadBtn" type="button">Download All Responses (JSON)</button>
+            <button id="clearBtn" type="button">Clear All Responses</button>
+        </div>
+
+        <h3>Saved Responses</h3>
+        <div id="responsesList" class="responses"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
